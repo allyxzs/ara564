@@ -1,0 +1,18 @@
+[package]
+name = "ara564"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 564 Sindicatos & Associações — associados, assembleias e benefícios coletivos, local e sem crates externas (família ARA 5xx)"
+license = "MIT"
+
+[lib]
+name = "ara564"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara564"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
