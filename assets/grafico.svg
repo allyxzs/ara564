@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="380" viewBox="0 0 820 380">
+<rect width="100%" height="100%" fill="#f7f2df"/>
+<rect x="10" y="10" width="800" height="360" fill="none" stroke="#1d5c3f" stroke-width="3"/>
+<rect x="18" y="18" width="784" height="344" fill="none" stroke="#b8860b" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="410" y="48" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#173d2a">ARA 564 Sindicatos &amp; Associações — benefícios usados</text>
+<text x="410" y="72" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#5c5a3a">16 associados ativos · 12 em dia (75,0%) · 25 usos de benefícios · gerado pelo próprio código</text>
+<text x="232" y="122" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#173d2a">clube</text>
+<rect x="244" y="100" width="430.0" height="32" rx="4" fill="#1d5c3f"/>
+<text x="684.0" y="122" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#173d2a">7 (43,8%)</text>
+<text x="232" y="172" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#173d2a">cursos</text>
+<rect x="244" y="150" width="430.0" height="32" rx="4" fill="#2e7d54"/>
+<text x="684.0" y="172" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#173d2a">7 (43,8%)</text>
+<text x="232" y="222" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#173d2a">convênio de saúde</text>
+<rect x="244" y="200" width="368.6" height="32" rx="4" fill="#b8860b"/>
+<text x="622.6" y="222" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#173d2a">6 (37,5%)</text>
+<text x="232" y="272" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#173d2a">jurídico</text>
+<rect x="244" y="250" width="245.7" height="32" rx="4" fill="#274e7d"/>
+<text x="499.7" y="272" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#173d2a">4 (25,0%)</text>
+<text x="232" y="322" text-anchor="end" font-family="Georgia,serif" font-size="16" fill="#173d2a">auxílio funeral</text>
+<rect x="244" y="300" width="61.4" height="32" rx="4" fill="#8c2f2f"/>
+<text x="315.4" y="322" font-family="Georgia,serif" font-size="16" font-weight="bold" fill="#173d2a">1 (6,3%)</text>
+<text x="410" y="356" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#5c5a3a">quantos associados ativos usaram cada benefício · referência 2026-12</text>
+</svg>
